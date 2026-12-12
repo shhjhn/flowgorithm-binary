@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="project"/>
+        <attribute name="authors" value="ANUBIS"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-12 08:55:56 "/>
+        <attribute name="created" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTEyOyIwODozMTo0MyAiOzI3NDc="/>
+        <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTEyOyIwODo1NTo1NiAiOzE7Mjg2NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;&#1044;&#1086;&#1073;&#1088;&#1086; &#1087;&#1086;&#1078;&#1072;&#1083;&#1086;&#1074;&#1072;&#1090;&#1100; &#1074; &#1087;&#1088;&#1086;&#1075;&#1088;&#1072;&#1084;&#1084;&#1091; &#1087;&#1077;&#1088;&#1077;&#1074;&#1086;&#1076;&#1072; &#1089; &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1099;&#1093; &#1074; &#1076;&#1074;&#1091;&#1095;&#1085;&#1099;&#1077; &#1095;&#1080;&#1089;&#1083;&#1072;, &#1080;&#1083;&#1080; &#1085;&#1072;&#1073;&#1072;&#1086;&#1088;&#1086;&#1090;&quot;" newline="True"/>
+            <output expression="&quot;&#1042;&#1099;&#1073;&#1077;&#1088;&#1080;&#1090;&#1077; &#1086;&#1087;&#1077;&#1088;&#1072;&#1094;&#1080;&#1102;: 1-c &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1099;&#1093; &#1074; &#1076;&#1074;&#1091;&#1080;&#1095;&#1085;&#1099;&#1077;, 2-&#1089; &#1076;&#1074;&#1091;&#1080;&#1095;&#1085;&#1099;&#1093; &#1074; &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1099;&#1077;&quot;" newline="True"/>
+            <declare name="item, r, n" type="Integer" array="False" size=""/>
+            <declare name="bits" type="String" array="False" size=""/>
+            <input variable="item"/>
+            <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1086;&#1077; &#1095;&#1080;&#1089;&#1083;&#1086;&quot;" newline="True"/>
+            <input variable="n"/>
+            <if expression="n == 0">
+                <then>
+                    <assign variable="bits" expression="&quot;0&quot;"/>
+                    <output expression="&quot;&#1044;&#1074;&#1086;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; bits" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="bits" expression="&quot;&quot;"/>
+                    <while expression="n &gt; 0">
+                        <assign variable="r" expression="n % 2"/>
+                        <assign variable="bits" expression="r &amp; bits"/>
+                        <assign variable="n" expression="(n - r)/2"/>
+                    </while>
+                    <output expression="&quot;&#1044;&#1074;&#1086;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; bits" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
