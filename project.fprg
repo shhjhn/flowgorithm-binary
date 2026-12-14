@@ -4,9 +4,9 @@
         <attribute name="name" value="project"/>
         <attribute name="authors" value="ANUBIS"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-12 09:51:48 "/>
+        <attribute name="saved" value="2026-12-14 10:03:38 "/>
         <attribute name="created" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTEyOyIwODozMTo0MyAiOzI3NDc="/>
-        <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTEyOyIwOTo1MTo0OCAiOzM7Mjg2NQ=="/>
+        <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTE0OyIxMDowMzozOCAiOzQ7Mjg1Ng=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -22,19 +22,26 @@
                         <then>
                             <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1086;&#1077; &#1095;&#1080;&#1089;&#1083;&#1086;&quot;" newline="True"/>
                             <input variable="n"/>
-                            <if expression="n == 0">
+                            <if expression="n &gt;= 0">
                                 <then>
-                                    <assign variable="bits" expression="&quot;0&quot;"/>
-                                    <output expression="&quot;&#1044;&#1074;&#1086;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; bits" newline="True"/>
+                                    <if expression="n == 0">
+                                        <then>
+                                            <assign variable="bits" expression="&quot;0&quot;"/>
+                                            <output expression="&quot;&#1044;&#1074;&#1086;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; bits" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <assign variable="bits" expression="&quot;&quot;"/>
+                                            <while expression="n &gt; 0">
+                                                <assign variable="r" expression="n % 2"/>
+                                                <assign variable="bits" expression="r &amp; bits"/>
+                                                <assign variable="n" expression="(n - r)/2"/>
+                                            </while>
+                                            <output expression="&quot;&#1044;&#1074;&#1086;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; bits" newline="True"/>
+                                        </else>
+                                    </if>
                                 </then>
                                 <else>
-                                    <assign variable="bits" expression="&quot;&quot;"/>
-                                    <while expression="n &gt; 0">
-                                        <assign variable="r" expression="n % 2"/>
-                                        <assign variable="bits" expression="r &amp; bits"/>
-                                        <assign variable="n" expression="(n - r)/2"/>
-                                    </while>
-                                    <output expression="&quot;&#1044;&#1074;&#1086;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; bits" newline="True"/>
+                                    <output expression="&quot;&#1058;&#1086;&#1083;&#1100;&#1082;&#1086; &#1087;&#1086;&#1083;&#1086;&#1078;&#1080;&#1090;&#1077;&#1083;&#1100;&#1085;&#1099;&#1077; &#1094;&#1080;&#1092;&#1088;&#1099;&quot;" newline="True"/>
                                 </else>
                             </if>
                         </then>
