@@ -4,9 +4,9 @@
         <attribute name="name" value="project"/>
         <attribute name="authors" value="ANUBIS"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-14 10:03:38 "/>
+        <attribute name="saved" value="2026-12-15 09:29:31 "/>
         <attribute name="created" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTEyOyIwODozMTo0MyAiOzI3NDc="/>
-        <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTE0OyIxMDowMzozOCAiOzQ7Mjg1Ng=="/>
+        <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTE1OyIwOToyOTozMSAiOzU7Mjg2Nw=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -48,18 +48,25 @@
                         <else>
                             <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1076;&#1074;&#1091;&#1080;&#1095;&#1085;&#1086;&#1077; &#1095;&#1080;&#1089;&#1083;&#1086;&quot;" newline="True"/>
                             <input variable="r"/>
-                            <declare name="result" type="Integer" array="False" size=""/>
-                            <assign variable="result" expression="0"/>
-                            <declare name="base" type="Integer" array="False" size=""/>
-                            <assign variable="base" expression="1"/>
-                            <declare name="digit" type="Integer" array="False" size=""/>
-                            <while expression="r &gt; 0">
-                                <assign variable="digit" expression="r % 10"/>
-                                <assign variable="result" expression="result + digit * base"/>
-                                <assign variable="base" expression="base * 2"/>
-                                <assign variable="r" expression="r / 10"/>
-                            </while>
-                            <output expression="&quot;&#1044;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; result" newline="True"/>
+                            <if expression="n &gt;= 0">
+                                <then>
+                                    <declare name="result" type="Integer" array="False" size=""/>
+                                    <assign variable="result" expression="0"/>
+                                    <declare name="base" type="Integer" array="False" size=""/>
+                                    <assign variable="base" expression="1"/>
+                                    <declare name="digit" type="Integer" array="False" size=""/>
+                                    <while expression="r &gt; 0">
+                                        <assign variable="digit" expression="r % 10"/>
+                                        <assign variable="result" expression="result + digit * base"/>
+                                        <assign variable="base" expression="base * 2"/>
+                                        <assign variable="r" expression="r / 10"/>
+                                    </while>
+                                    <output expression="&quot;&#1044;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; result" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;&#1058;&#1086;&#1083;&#1100;&#1082;&#1086; &#1087;&#1086;&#1083;&#1086;&#1078;&#1080;&#1090;&#1077;&#1083;&#1100;&#1085;&#1099;&#1077; &#1094;&#1080;&#1092;&#1088;&#1099;&quot;" newline="True"/>
+                                </else>
+                            </if>
                         </else>
                     </if>
                     <output expression="&quot;&#1042;&#1099;&#1073;&#1077;&#1088;&#1080;&#1090;&#1077; &#1086;&#1087;&#1077;&#1088;&#1072;&#1094;&#1080;&#1102;: 1-c &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1099;&#1093; &#1074; &#1076;&#1074;&#1091;&#1080;&#1095;&#1085;&#1099;&#1077;, 2-&#1089; &#1076;&#1074;&#1091;&#1080;&#1095;&#1085;&#1099;&#1093; &#1074; &#1076;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1099;&#1077;, 0-&#1074;&#1099;&#1093;&#1086;&#1076;&quot;" newline="True"/>
