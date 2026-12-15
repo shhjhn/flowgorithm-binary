@@ -4,9 +4,10 @@
         <attribute name="name" value="project"/>
         <attribute name="authors" value="ANUBIS"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-15 09:29:31 "/>
+        <attribute name="saved" value="2026-12-15 03:42:58 "/>
         <attribute name="created" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTEyOyIwODozMTo0MyAiOzI3NDc="/>
         <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTE1OyIwOToyOTozMSAiOzU7Mjg2Nw=="/>
+        <attribute name="edited" value="SmF2eGFyb3YtU2hveGpheG9uO1BDLTA2OzIwMjYtMTItMTU7IjAzOjQyOjU4ICI7MTszNDU0"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -48,20 +49,35 @@
                         <else>
                             <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1076;&#1074;&#1091;&#1080;&#1095;&#1085;&#1086;&#1077; &#1095;&#1080;&#1089;&#1083;&#1086;&quot;" newline="True"/>
                             <input variable="r"/>
-                            <if expression="n &gt;= 0">
+                            <if expression="r &gt;= 0">
                                 <then>
                                     <declare name="result" type="Integer" array="False" size=""/>
                                     <assign variable="result" expression="0"/>
                                     <declare name="base" type="Integer" array="False" size=""/>
                                     <assign variable="base" expression="1"/>
                                     <declare name="digit" type="Integer" array="False" size=""/>
+                                    <declare name="ok" type="Boolean" array="False" size=""/>
+                                    <assign variable="ok" expression="true"/>
                                     <while expression="r &gt; 0">
                                         <assign variable="digit" expression="r % 10"/>
+                                        <if expression="digit &gt; 1">
+                                            <then>
+                                                <assign variable="ok" expression="false"/>
+                                            </then>
+                                            <else/>
+                                        </if>
                                         <assign variable="result" expression="result + digit * base"/>
                                         <assign variable="base" expression="base * 2"/>
                                         <assign variable="r" expression="r / 10"/>
                                     </while>
-                                    <output expression="&quot;&#1044;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; result" newline="True"/>
+                                    <if expression="ok">
+                                        <then>
+                                            <output expression="&quot;&#1044;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; result" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;not a binary number&quot;" newline="True"/>
+                                        </else>
+                                    </if>
                                 </then>
                                 <else>
                                     <output expression="&quot;&#1058;&#1086;&#1083;&#1100;&#1082;&#1086; &#1087;&#1086;&#1083;&#1086;&#1078;&#1080;&#1090;&#1077;&#1083;&#1100;&#1085;&#1099;&#1077; &#1094;&#1080;&#1092;&#1088;&#1099;&quot;" newline="True"/>
