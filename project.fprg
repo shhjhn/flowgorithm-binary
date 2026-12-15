@@ -4,10 +4,10 @@
         <attribute name="name" value="project"/>
         <attribute name="authors" value="ANUBIS"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-15 03:42:58 "/>
+        <attribute name="saved" value="2026-12-15 03:45:20 "/>
         <attribute name="created" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTEyOyIwODozMTo0MyAiOzI3NDc="/>
         <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTE1OyIwOToyOTozMSAiOzU7Mjg2Nw=="/>
-        <attribute name="edited" value="SmF2eGFyb3YtU2hveGpheG9uO1BDLTA2OzIwMjYtMTItMTU7IjAzOjQyOjU4ICI7MTszNDU0"/>
+        <attribute name="edited" value="SmF2eGFyb3YtU2hveGpheG9uO1BDLTA2OzIwMjYtMTItMTU7IjAzOjQ1OjIwICI7MjszNDQ3"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -75,7 +75,7 @@
                                             <output expression="&quot;&#1044;&#1077;&#1089;&#1103;&#1090;&#1080;&#1095;&#1085;&#1086;&#1077;: &quot; &amp; result" newline="True"/>
                                         </then>
                                         <else>
-                                            <output expression="&quot;not a binary number&quot;" newline="True"/>
+                                            <output expression="&quot;&#1053;&#1077; &#1076;&#1074;&#1091;&#1080;&#1095;&#1085;&#1086;&#1077; &#1095;&#1080;&#1089;&#1083;&#1086;!&quot;" newline="True"/>
                                         </else>
                                     </if>
                                 </then>
